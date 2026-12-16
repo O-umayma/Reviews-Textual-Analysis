@@ -1,0 +1,13 @@
+pandas
+numpy
+pyarrow
+matplotlib
+tqdm
+geonamescache
+fast-langdetect
+vaderSentiment
+wordcloud
+scikit-learn
+transformers
+torch
+ollama
