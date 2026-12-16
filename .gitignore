@@ -1,0 +1,10 @@
+yelp_data/
+*.json
+*.parquet
+data/
+saved_runs/
+outputs/
+*.bin
+*.tmp
+.ipynb_checkpoints/
+__pycache__/
